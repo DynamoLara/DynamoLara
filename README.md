@@ -1,16 +1,28 @@
-## Hi there 👋
+# Sup, I'm DynamoLara 🎨
 
-<!--
-**DynamoLara/DynamoLara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · JavaScript
 
-Here are some ideas to get you started:
+> Enjoy the process. | Self-taught developer • Python • learning Swedish • astronomy 🎮
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Beyond code
+
+- Into anime and climbing
+- Happiest with a coffee and a blank page
+
+### Languages
+
+- Learning Bulgarian & Hebrew
+
+### A few things about me
+
+- 🔭 Currently building a small CLI tool
+- 💬 Ask me about distributed systems
+- 🌱 Learning Finnish and Greek
+
+### Things I build with
+
+- `Haskell`
+- `C`
+- `PHP`
+- `C#`
+- `Python & pandas`
